@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-5ifcd1xg\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-vjx9lhkt\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-0s_dtiex\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ttyy6ot5\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-l4jppnrp\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #6 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-sd9ukvkb\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
+=== #7 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-vvo6piov\main.py", line 5
+    if n[i] < n[i-1]:
+                     ^
+IndentationError: unindent does not match any outer indentation level
