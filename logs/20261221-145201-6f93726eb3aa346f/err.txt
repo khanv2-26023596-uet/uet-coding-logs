@@ -1,0 +1,150 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-jmkaklph\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xz3pr0jl\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-w9sdr36m\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-jux_i3cd\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-1v_doj95\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #6 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-7u5ppd7l\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #7 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-gapqp6v9\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #8 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-3cuo7g0n\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #9 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-6gn3n3gq\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #10 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-cw2zwyfs\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #11 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-5ch_rqlx\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #12 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-cn6m_3mn\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #13 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-u8fyn1uu\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #14 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-y3tkmlig\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #15 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-koblwhta\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #16 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xh79l9r1\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #17 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-0o0hwhxm\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #18 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-dptbwb8v\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #19 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xmtxe79q\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #20 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-dmfr1iq6\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #21 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-oy04hn5b\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #22 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-4wr0s92q\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #23 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-fqhuerw4\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #24 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-6k8ycxnm\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #25 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-qi95zixg\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #26 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-9q446baj\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #27 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-to4n4f3d\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #28 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-iw378x2z\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #29 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-26sf_j_z\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?
+=== #30 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-pwpfz6vt\main.py", line 3
+    if x + y = n:
+       ^^^^^
+SyntaxError: cannot assign to expression here. Maybe you meant '==' instead of '='?

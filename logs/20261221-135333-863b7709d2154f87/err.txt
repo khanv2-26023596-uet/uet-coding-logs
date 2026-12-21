@@ -1,0 +1,48 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-hpzd_tir\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-aopcdu8k\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-r08jo8ba\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xc5n6fb1\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-drf_vdd1\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #6 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-mxdxo95t\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #7 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-k3hr8nic\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #8 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-1qnd_n9s\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #9 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-bxupdblg\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #10 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-25rngv4u\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #11 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-3fehm3xm\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5
+=== #12 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ha0l6jvi\main.py", line 6
+    
+IndentationError: expected an indented block after 'for' statement on line 5

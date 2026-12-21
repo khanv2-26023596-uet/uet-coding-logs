@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-c6wgiuhi\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-yst9eqrz\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-oaogcv4g\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-84qcmlgq\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-u1x2b443\main.py", line 4
+    x, y = map(int, input().split())
+    ^
+IndentationError: expected an indented block after function definition on line 1

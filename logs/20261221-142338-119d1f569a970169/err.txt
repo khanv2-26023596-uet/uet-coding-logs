@@ -1,0 +1,144 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-60g02dx3\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-6gflvz7h\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ik_3vph3\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-4d21_9ew\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-7s77aan2\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-lvthb31l\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-laaxrtrk\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-djo5nk85\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-inpyozwn\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-nnl5rvz4\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-93h2jqs2\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-7_eh58if\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-mc8maf89\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-oevld1uf\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-jc2gl5k4\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-5cp10_4q\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-dglnyr7u\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ypru6_p2\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-rnxpx7ze\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-jaq_of5j\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-p2nqqu9f\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xzqnarxv\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-5d5jw_d0\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-oudccyc8\main.py", line 6, in <module>
+    if n % i == 0:
+       ~~^~~
+ZeroDivisionError: division by zero

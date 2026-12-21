@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-4pyjqx67\main.py", line 1, in <module>
+    oct(a)
+        ^
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ibfx4vqh\main.py", line 1, in <module>
+    oct(a)
+        ^
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-rwlqyoxb\main.py", line 1, in <module>
+    oct(a)
+        ^
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-ipwjaesi\main.py", line 1, in <module>
+    oct(a)
+        ^
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-cuuqx1uw\main.py", line 1, in <module>
+    oct(a)
+        ^
+NameError: name 'a' is not defined

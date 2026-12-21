@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-_5u1moy8\main.py", line 2, in <module>
+    if chr(a) == ord(A):
+       ~~~^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-0uh8wvg0\main.py", line 2, in <module>
+    if chr(a) == ord(A):
+       ~~~^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-wnki1zw4\main.py", line 2, in <module>
+    if chr(a) == ord(A):
+       ~~~^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-pjx3c2oh\main.py", line 2, in <module>
+    if chr(a) == ord(A):
+       ~~~^^^
+TypeError: 'str' object cannot be interpreted as an integer
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-7qe9ujgf\main.py", line 2, in <module>
+    if chr(a) == ord(A):
+       ~~~^^^
+TypeError: 'str' object cannot be interpreted as an integer

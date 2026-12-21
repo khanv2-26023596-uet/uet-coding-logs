@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-mh8l3ij_\main.py", line 2
+    if a = A:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-8arnjecd\main.py", line 2
+    if a = A:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-89v10wog\main.py", line 2
+    if a = A:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-i7dkha3v\main.py", line 2
+    if a = A:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-3x0fq3bx\main.py", line 2
+    if a = A:
+       ^^^^^
+SyntaxError: invalid syntax. Maybe you meant '==' or ':=' instead of '='?

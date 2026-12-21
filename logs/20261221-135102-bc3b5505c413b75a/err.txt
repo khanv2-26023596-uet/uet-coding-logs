@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xjfklgzz\main.py", line 2
+    if chr(a) = ord(A):
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #2 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-h9o8__6b\main.py", line 2
+    if chr(a) = ord(A):
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #3 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-2bji56oi\main.py", line 2
+    if chr(a) = ord(A):
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #4 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xkgrv4ty\main.py", line 2
+    if chr(a) = ord(A):
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?
+=== #5 ===
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-8jxi2efb\main.py", line 2
+    if chr(a) = ord(A):
+       ^^^^^^
+SyntaxError: cannot assign to function call here. Maybe you meant '==' instead of '='?

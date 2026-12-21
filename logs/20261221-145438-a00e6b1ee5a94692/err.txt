@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-b5_7lzlg\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-xh6_4dal\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-gu2klqdu\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-gtz9d8ao\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-60_6npgq\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-1n4rabiv\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-d0oj8f2m\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-5ddlsz2o\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-7ki942aa\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\AQ\AppData\Local\Temp\py-run-kkhexygc\main.py", line 2, in <module>
+    if A:
+       ^
+NameError: name 'A' is not defined. Did you mean: 'a'?
